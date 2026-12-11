@@ -1,0 +1,12 @@
+Visual Toggle (Minecraft 26.3, Fabric)
+Shift+M: alterna entre
+  - sem balanco: bobbing OFF, FOV effects 0%, damage tilt 0%
+  - vanilla:     bobbing ON,  FOV effects 100%, damage tilt 100%
+
+COMO COMPILAR
+1. Instale o JDK 25 (ex.: Temurin, adoptium.net).
+2. Abra um terminal nesta pasta.
+3. Windows: gradlew build     Linux/Mac: ./gradlew build
+4. O mod fica em build/libs/visualtoggle-1.0.0.jar
+   (NAO use o arquivo -sources).
+5. Copie o .jar para a pasta mods do perfil 26.3 Fabric e instale o Fabric API.
